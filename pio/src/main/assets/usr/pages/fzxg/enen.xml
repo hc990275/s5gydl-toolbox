@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">频道名字：主频道</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1541099280</slice>
+            <slice size="16" color="#FF0000" break="true">交流群名字：相亲相爱一家人 🇨🇳</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1471163657</slice>
+            <slice size="16" color="#FF0000" break="true">频道名字：Pubg</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1639219511</slice>
+            <slice size="16" color="#FF0000" break="true">交流群名字：Esp</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1632599069</slice>
+        </slices>
+        </text>
+</group>
+
+<group title="TG相关">
+
+<group title="TG相关">
+<!-- 频道-->
+    <page link="https://t.me/enenhz">
+        <title>TG:和平-通知频道</title>
+        <desc>@enenhz</desc>
+    </page>
+<!-- END -->
+<!-- 聊天群 -->
+    <page link="https://t.me/eeneeneen">
+        <title>TG:和平-交流群</title>
+        <desc>@eeneeneen</desc>
+    </page>
+<!-- END -->
+    <page link="https://t.me/enenhz">
+        <title>TG:PUBG-通知频道</title>
+        <desc>@enenhz</desc>
+    </page>
+<!-- END -->
+<!-- 聊天群 -->
+    <page link="https://t.me/+SrFCYp8q1zY5NDY0">
+        <title>TG:PUBG-交流群</title>
+        <desc>私密群组无法显示</desc>
+    </page>
+<!-- END -->
+<!-- 反馈机器人 -->
+    <page link="https://t.me/Nbhhdw_bot">
+        <title>反馈机器人</title>
+        <desc>@Nbhhdw_bot</desc>
+    </page>
+
+    <group title="验证下载相关">
+      <action>
+            <title>嗯嗯pubg过验证</title>
+            <set>. ./wlbbaa/enengyz.sh</set>
+        </action>
+      <action>
+            <title>嗯嗯pubg取消验证</title>
+            <set>. ./wlbbaa/enenqxyz.sh</set>
+        </action>
+</group>
+    </group>

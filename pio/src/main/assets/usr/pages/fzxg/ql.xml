@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <group>
+        <text>
+        <slices>
+            <slice break="true"></slice>
+            <slice size="16" color="#FF0000" break="true">频道名字：小麒麟公益更新通知</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1520160417</slice>
+            <slice size="16" color="#FF0000" break="true">交流群名字：小麒麟</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1691093718</slice>
+        </slices>
+        </text>
+</group>
+
+<group title="TG相关">
+<!-- 频道-->
+    <page link="https://t.me/z46676">
+        <title>TG通知频道</title>
+        <desc>@z46676</desc>
+    </page>
+<!-- END -->
+<!-- 聊天群 -->
+    <page link="https://t.me/z194543">
+        <title>TG交流群</title>
+        <desc>@z194543</desc>
+    </page>
+<!-- END -->
+<!-- 反馈机器人 -->
+    <page link="https://t.me/Nbhhdw_bot">
+        <title>反馈机器人</title>
+        <desc>@Nbhhdw_bot</desc>
+    </page>
+<!-- END -->
+</group>

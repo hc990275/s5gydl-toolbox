@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<group>
+        <text>
+            <title>使用说明</title>
+            <desc>
+★ 使用前请手动备份以下文件再进行使用：
+
+/data/system/users/0/settings_ssaid.xml
+
+如果变砖了卡米开不了机，你就进TWRP还原，不会搞机
+的小白就别用了，用小米MIUI12及以上自带的隐私功能
+"虚拟身份ID" 进行修改，一样的效果，而不需要特意去使
+用本软件进行修改 。
+
+★ 该软件需要root，请手动进面具给予root权限后再运行
+            </desc>
+        </text>
+        <group>
+        <page html="https://wwi.lanzouy.com/iuTIO00i8e6h" title="软件下载地址" />
+  </group>
+
+<group>

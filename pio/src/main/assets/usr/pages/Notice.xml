@@ -1,0 +1,86 @@
+cat <<Han
+<?xml version="1.0" encoding="utf-8"?>
+<resource dir="file:///android_asset/Configuration_File" />
+<group>
+Han
+
+
+if $LOCKED; then
+cat <<Han
+    <text>
+        <slices>
+            <slice size="18" color="#FFFF0000">未能获取到ROOT权限，能用啥功能自己去玩吧</slice>
+        </slices>
+    </text>
+Han
+fi
+
+cat <<Han
+    <page html="https://404nb.lanzoum.com/b00pxnq6j">
+        <title>官方网站</title>
+        <summary sh=". ./CheckUpdate.sh" />
+        </page>
+</group>
+Han
+cat <<Han
+
+<group>
+        <text>
+        <slices>
+        <slice size="22" color="#003366">TG频道群组：</slice>
+            <slice size="20" color="#FF0000" break="true"></slice>
+            <slice size="20" color="#FF0000" break="true">如果二改本软件，请在右上角设置和下面关于添加下面群组和频道信息。</slice>
+        </slices>
+        </text>
+
+<!-- START -->
+    <page link="https://t.me/wlbbaa">
+        <title>TG通知频道</title>
+        <desc>@wlbbaa</desc>
+    </page>
+<!-- END -->
+<!-- START -->
+    <page link="https://t.me/sddzn">
+        <title>TG交流群</title>
+        <desc>@sddzn</desc>
+    </page>
+<!-- END -->
+
+<!-- START -->
+    <page link="https://t.me/Nbhhdw_bot">
+        <title>反馈机器人</title>
+        <desc>@Nbhhdw_bot</desc>
+    </page>
+<!-- END -->
+<!-- START -->
+    <page link="https://t.me/setlanguage/zhcncc">
+        <title>电报设置中文</title>
+    </page>
+<!-- END -->
+    
+<group title="">
+    <page title="软件修复区" config-sh="cat \$Pages/bz.xml" />
+    <page title="关于开发区" config-sh=". \$Pages/In_Regard_To.xml" />
+</group>
+<group>
+<!-- START -->
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">网盘更新</slice>
+        </slices>
+        </text>
+    <page html="https://404nb.lanzoum.com/b00pxnq6j">
+        <title>辅助助手网盘</title>
+<desc>密码关注顶部栏</desc>
+    </page>
+<!-- END -->
+</group>
+<group>
+      <action>
+            <title>查找助手自动卸载原因</title>
+            <desc>复制输出发到反馈机器人那里</desc>
+            <set>. ./wlbbaa/xzyy.sh</set>
+        </action>
+</group>
+</group>
+Han

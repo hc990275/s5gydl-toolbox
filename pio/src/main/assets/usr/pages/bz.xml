@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resource dir="file:///android_asset/Configuration_File" />
+<group>
+<!-- START -->
+    <action confirm="true" auto-off="true" interruptible="false">
+        <title>重启本软件</title>
+        <set>am start -S $Package_name/com.projectkr.shell.SplashActivity</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <action confirm="true" auto-off="true" interruptible="false">
+        <title>完全退出本软件</title>
+        <set>am force-stop $Package_name</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <action confirm="true" auto-off="true" interruptible="false">
+        <title>点击清除「工具箱」全部缓存</title>
+        <set>rm -rf $TMPDIR ~/downloader $ShellScript/cache $TMPDIR $Data_Dir/.Empty</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <action confirm="true" auto-off="true" interruptible="false">
+        <title>点击清除「工具箱」全部应用数据</title>
+        <set>pm clear $Package_name</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <action confirm="true" auto-off="true" interruptible="false">
+        <title>「工具箱」异常修复</title>
+        <set>pm clear $Package_name; am start -S $Package_name/com.projectkr.shell.SplashActivity</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <action confirm="true" auto-off="true" interruptible="false">
+        <title>一键卸载工具箱</title>
+        <set>pm uninstall $Package_name</set>
+    </action>
+<!-- END -->
+</group>

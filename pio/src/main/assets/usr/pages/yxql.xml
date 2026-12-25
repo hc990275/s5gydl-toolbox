@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+    <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">各类游戏清理数据</slice>
+            <slice size="16" color="#FF0000" break="true">我只玩CFM，其他游戏不怎么接触，没咋写，和平和使命召唤都是小怪兽写的。</slice>
+            <slice size="16" color="#FF0000" break="true">王者还没写</slice>
+        </slices>
+        </text>
+   <pages>
+        <page title="CFM"config-sh="cat $Pages/yxql/cfm.xml"/>
+        <page title="和平"config-sh="cat $Pages/yxql/pubg.xml"/>
+        <page title="使命召唤"config-sh="cat $Pages/yxql/cod.xml"/>
+        <page title="王者荣耀"config-sh="cat $Pages/yxql/wangzhe.xml"/>
+    </pages>
+    </group>
+    <group title="通用功能">
+
+    <action auto-off="false">
+        <title>屏蔽辅助绘制图层</title>
+        <desc>设置好辅助自瞄或追踪再开启，不用辅助时候关闭</desc>
+        <set>. ./wlbbaa/pbhz.sh</set>
+        <params>
+            <param name="sz" options-sh="echo -e '0|［自定义辅助］'\\n'1|［NRLSP］'\\n'2|［World］'" />
+            <param name="bm" title="这里填应用包名(一般是com开头)️"/>
+        </params>
+    </action>
+<!-- START -->
+    <action interruptible="false">
+        <title>APP转位</title>
+        <desc>用于APP从32位转为64位，从64位转为32位</desc>
+        <set>. ./wlbbaa/appzw.sh</set>
+        <params>
+            <param name="bm" title="输入APP的应用包名一般情况以(com.)开头，例如CFM的是com.tencent.tmgp.cf" />
+        </params>
+    </action>
+<!-- END -->
+      <action>
+        <title>一键修复腾讯游戏出现闪退</title>
+            <set>. ./wlbbaa/fangshan.sh</set>
+        </action>
+      <action>
+        <title>还原触摸修改的数据</title>
+            <set>. ./wlbbaa/chumo.sh</set>
+        </action>
+        <page title="安卓12一键修改AID"config-sh="cat $Pages/yxql/android12.xml"/>
+    </group>

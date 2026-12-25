@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">频道名字：小迷糊通知频道</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1716828178</slice>
+            <slice size="16" color="#FF0000" break="true">交流群名字：小迷糊</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1663425090</slice>
+        </slices>
+        </text>
+</group>
+
+<group title="TG相关">
+<!-- 频道-->
+    <page link="https://t.me/xmhgfpd">
+        <title>TG通知频道</title>
+        <desc>@xmhgfpd</desc>
+    </page>
+<!-- END -->
+<!-- 聊天群 -->
+    <page link="https://t.me/xmhnb">
+        <title>TG交流群</title>
+        <desc>@xmhnb</desc>
+    </page>
+<!-- END -->
+<!-- 反馈机器人 -->
+    <page link="https://t.me/Nbhhdw_bot">
+        <title>反馈机器人</title>
+        <desc>@Nbhhdw_bot</desc>
+    </page>
+    </group>

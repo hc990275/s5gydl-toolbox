@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<group>
+        <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">公告</slice>
+        </slices>
+        </text>
+<!-- 公告 -->
+      <action>
+            <title>本页面即时公告</title>
+            <desc>不明白的点击此处获取解答
+            </desc>
+            <set>. ./wlbbaa/cfmgg.sh</set>
+        </action>
+<!-- END -->
+         </group>
+     <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">防封专区</slice>
+        </slices>
+        </text>
+    <action auto-off="false">
+        <title>CFM一键执行</title>
+            <summary sh="echo '全自动开启防封，下游戏请运行关闭(自动开启防追)'" />
+        <set>. ./wlbbaa/cfmyjyt.sh</set>
+        <params>
+            <param name="sz" title="全自动开启防封，下游戏请运行关闭(自动开启防追)"options-sh="echo -e '0|［自定义范围］'\\n'1|［关闭］'\\n'2|［7000-10500❗️］'\\n'3|［6000-11000‼️］'\\n'4|［5000-12000‼️‼️］'\\n'5|［500-18000‼️‼️‼️］'" />
+        </params>
+            <param name="dd" title="等待时间-❗除了关闭，其他必须设置❗️" placeholder="设置等待值(秒)重启CFM之后多久运行防封(你能登录到大厅的大概时间)"/>
+            <param name="mix" title="最小值-微信区推荐7000.QQ区推荐500    ️" placeholder="推荐值7000" value="8000"/>
+            <param name="max" title="最大值-推荐10011      " placeholder="推荐值10500" value="10011"/>
+    </action>
+    <action auto-off="false">
+        <title>CFM卡96%紧急避险</title>
+            <summary sh="echo '恢复网络手搓本局比赛，避免进不去游戏掉信誉分和排位分。'" />
+        <set>. ./wlbbaa/cfmjjbx.sh</set>
+    </action>
+    <action auto-off="false">
+        <title>CFM数据防封</title>
+            <summary sh="echo '下游戏防追必开启！下次玩游戏必关闭！'" />
+        <set>. ./wlbbaa/cfmsjff.sh</set>
+        <params>
+            <param name="sz" title="下游戏防追必开启！下次玩游戏必关闭！️" options-sh="echo -e '0|［一键开启数据防封1和2］'\\n'1|［一键关闭数据防封1和2］'\\n'2|［开启数据防封1］'\\n'3|［关闭数据防封1］'\\n'4|［开启数据防封2］'\\n'5|［关闭数据防封2］'" />
+        </params>
+    </action>
+    <action auto-off="false">
+        <title>CFM白名单防封</title>
+            <summary sh="echo '防3650必开启！'" />
+        <set>. ./wlbbaa/cfmff.sh</set>
+        <params>
+            <param name="sz" title="防3650必开启！" options-sh="echo -e '0|［开启防封］'\\n'1|［关闭防封］'" />
+        </params>
+            <param name="mix" title="最小值-微信区推荐7000.QQ区推荐500    " placeholder="推荐值7000" value="8000"/>
+            <param name="max" title="最大值-推荐10011      " placeholder="推荐值10500" value="10011"/>
+    </action>
+    <action interruptible="false">
+        <title>CFM修复打不开</title>
+            <summary sh="echo '！！打不开之后！！自己重装过CFM的建议勾选下面，没重装的不需要勾选。'" />
+        <set> ./wlbbaa/cfmxf.sh</set>
+        <params>
+            <param name="Subdirectory" label="修复打不开并重装CFM" type="checkbox" value="0" />
+        </params>
+    </action>
+    
+    </group>
+     <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">封号专区</slice>
+            <slice size="16" color="#FF0000" break="true">不明白的请获取顶部公告查看说明</slice>
+        </slices>
+        </text>
+<!-- START -->
+        <action confirm="true" auto-off="false" interruptible="false">
+        <title>清理CFM数据</title>
+        <desc>相当于刚安装游戏没打开过</desc>
+        <set>pm clear com.tencent.tmgp.cf</set>
+    </action>
+<!-- END -->
+<!-- START -->
+        <action confirm="true" auto-off="false" interruptible="false">
+        <title>！！！！CFM数据备份！！！！</title>
+        <desc>清除数据后，更新游戏，上一个号，更新地图，退出游戏备份数据</desc>
+        <set>. ./wlbbaa/cfmbf.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+        <action confirm="true" auto-off="false" interruptible="false">
+        <title>CFM数据恢复</title>
+        <desc>前提先备份了，封号后直接运行这一个再去修改AID</desc>
+        <set>. ./wlbbaa/cfmhf.sh</set>
+    </action>
+<!-- END -->
+        <action confirm="true" auto-off="false" interruptible="false">
+        <title>CFM更新阻止和放开</title>
+        <desc>用于每次退出游戏提示需要更新资源的用户</desc>
+        <set>. ./wlbbaa/cfmgx.sh</set>
+    </action>
+<!-- START -->
+        <action confirm="true" auto-off="false" interruptible="false">
+        <title>CFM自动转位</title>
+        <desc>全自动转换游戏位数</desc>
+        <set>. ./wlbbaa/cfmzw.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+        <action confirm="true" auto-off="false" interruptible="false">
+        <title>CFM触发</title>
+        <desc>迅速打开游戏和关闭</desc>
+        <set>. ./wlbbaa/cfmcf.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+        <action confirm="true" auto-off="false" interruptible="false">
+        <title>修改游戏AID设备标识符 (只兼容安卓7~11)</title>
+        <desc>做完这一步以后，用 "应用伪装" "设备ID修改器" 修改游戏安卓ID，最后重启手机</desc>
+        <set>. ./wlbbaa/cfmaid.sh</set>
+    </action>
+<!-- END -->
+
+    </group>
+    <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">和顶部重合，直选功能</slice>
+            <slice size="16" color="#FF0000" break="true">此项作为备用</slice>
+        </slices>
+        </text>
+<!-- START -->
+        <action confirm="true" auto-off="false" interruptible="false">
+        <title>CFM数据防封1</title>
+        <desc>大厅开启</desc>
+        <set>. ./wlbbaa/cfmsjbh1.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+        <action confirm="true" auto-off="false" interruptible="false">
+        <title>CFM取消数据防封1</title>
+        <desc>关闭游戏+取消数据防封1</desc>
+        <set>. ./wlbbaa/cfmsjhf1.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+        <action confirm="true" auto-off="false" interruptible="false">
+        <title>CFM数据防封2</title>
+        <desc>大厅开启</desc>
+        <set>. ./wlbbaa/cfmsjbh2.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+        <action confirm="true" auto-off="false" interruptible="false">
+        <title>CFM取消数据防封2</title>
+        <desc>关闭游戏+取消数据防封2</desc>
+        <set>. ./wlbbaa/cfmsjhf2.sh</set>
+    </action>
+<!-- END -->
+    <action interruptible="false">
+        <title>CFM白名单开发入口</title>
+        <desc>这里我自己调试的入口，你们用不了。</desc>
+        <set>/data/user/0/com.termux/files/home/游戏相关/cfmbmd.sh</set>
+        <params>
+            <param name="mix" title="最小值" />
+            <param name="max" title="最大值" />
+        </params>
+    </action>
+        </group>
+
+<group>

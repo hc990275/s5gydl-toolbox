@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+        <group>
+                <text>
+            <title>软件更新</title>
+            <desc>
+★ 请选择自己想要更新的方式
+            </desc>
+<!-- START -->
+    <page html="`echo https://404nb.lanzoum.com/b00pxnq6j`">
+        <title>网站更新APP</title>
+<desc>一般不更新，机器人或者交流群有反馈才更新。</desc>
+    </page>
+<!-- END -->
+<!-- START -->
+    <action>
+        <title>在线更新APP</title>
+<desc>一般不更新，机器人或者交流群有反馈才更新。</desc>
+        <get>. ./wlbbaa/zxgxapp.sh</get>
+        <set>. ./wlbbaa/zxgxapp.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <action>
+        <title>在线更新内核</title>
+<desc>一般用不到，特殊情况用这个！目前先不写。</desc>
+        <get>. ./wlbbaa/zxgxnh.sh</get>
+        <set>. ./wlbbaa/zxgxnh.sh</set>
+    </action>
+<!-- END -->
+            </group>

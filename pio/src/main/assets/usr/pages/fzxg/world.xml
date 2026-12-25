@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">频道名字：Hello World Tip</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1645737292</slice>
+            <slice size="16" color="#FF0000" break="true">交流群名字：WorldEsp</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1579185204</slice>
+        </slices>
+        </text>
+</group>
+        <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">公告</slice>
+        </slices>
+        </text>
+<!-- 公告 -->
+      <action>
+            <title>本页面即时公告</title>
+            <desc>不明白的点击此处获取解答
+            </desc>
+            <set>. ./wlbbaa/worldgg.sh</set>
+        </action>
+<!-- END -->
+         </group>
+
+<group title="TG相关">
+<!-- 频道-->
+    <page link="https://t.me/DreamHakcTip">
+        <title>TG:通知频道</title>
+        <desc>@DreamHakcTip</desc>
+    </page>
+<!-- END -->
+<!-- 聊天群 -->
+    <page link="https://t.me/DreamHackEsp">
+        <title>TG:交流群</title>
+        <desc>@DreamHackEsp</desc>
+    </page>
+<!-- END -->
+<!-- 反馈机器人 -->
+    <page link="https://t.me/Nbhhdw_bot">
+        <title>反馈机器人</title>
+        <desc>@Nbhhdw_bot</desc>
+    </page>
+<!-- END -->
+<!-- 释放sh-->
+<!-- END -->
+<!-- 雪花大杂烩过验证 -->
+    <group title="验证下载相关">
+      <action>
+            <title>World过验证</title>
+            <set>. ./wlbbaa/worldgyz.sh</set>
+        </action>
+      <action>
+            <title>World取消验证</title>
+            <set>. ./wlbbaa/worldqxyz.sh</set>
+        </action>
+      <action>
+            <title>World修复闪退</title>
+        <desc>必须装有World</desc>
+            <set>. ./wlbbaa/worldxfst.sh</set>
+        </action>
+</group>
+<!-- END -->
+<!--雪花和平下载-->
+    <group>
+    
+    </group>

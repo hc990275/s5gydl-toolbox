@@ -1,0 +1,35 @@
+cat <<Han
+<?xml version="1.0" encoding="utf-8"?>
+<group title="">
+<!-- START -->
+    <page link="https://github.com/helloklf/kr-scripts">
+        <title>「kr-scripts」、Github：helloklf | 酷安：嘟嘟斯基</title>
+        <desc>本软件基于「kr-scripts」框架制作，原软件名：「PIO」</desc>
+    </page>
+<!-- END -->
+<!-- START -->
+    <page link="https://lsdy.top">
+        <title>Windows版：「搞机助手」，以及更多实用软件</title>
+        <desc>本软件是二改「搞机助手-Local」页面修改，原软件名：「搞机助手」</desc>
+    </page>
+<!-- END -->
+<!-- START -->
+    <page link="http://d.binmt.cc">
+        <title>MT管理器</title>
+        <desc>本软件全程由「MT管理器」工具编译制作</desc>
+    </page>
+<!-- END -->
+<!-- START -->
+    <text>
+        <slice link="http://bbs.binmt.cc/" size="15" color="#FF0366D6" u="1">MT论坛bbs.binmt.cc</slice>
+    </text>
+<!-- END -->
+<!-- START -->
+    <action confirm="true" auto-off="true" >
+        <title>酷安@炎魔科技</title>
+        <desc>皮一下</desc>
+        <set>am start -d coolmarket://u/20858278</set>
+    </action>
+<!-- END -->
+</group>
+Han

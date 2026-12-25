@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">本人所写功能只开放在助手交流群和新功能内测QQ群</slice>
+            <slice size="16" color="#FF0000" break="true">执行功能条件必须在助手电报交流群内。</slice>
+        </slices>
+        </text>
+        </group>
+<group>
+      <action>
+            <title>清理验证所有残留</title>
+            <set>. ./wlbbaa/qlcl.sh</set>
+        </action>
+        </group>
+         <group>
+    <pages>
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/xh.xml">
+        <title>雪花</title>
+    </page>
+<!-- END -->
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/world.xml">
+        <title>World</title>
+    </page>
+<!-- END -->
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/byg.xml">
+        <title>搬运工</title>
+    </page>
+<!-- END -->
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/ql.xml">
+        <title>小麒麟</title>
+    </page>
+<!-- END -->
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/yx.xml">
+        <title>优秀国际服</title>
+    </page>
+<!-- END -->
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/jojo.xml">
+        <title>jojo</title>
+    </page>
+<!-- END -->
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/nrlsp.xml">
+        <title>nrlsp</title>
+    </page>
+<!-- END -->
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/xmh.xml">
+        <title>小迷糊</title>
+    </page>
+<!-- END -->
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/enen.xml">
+        <title>嗯嗯</title>
+    </page>
+<!-- END -->
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/volo.xml">
+        <title>volo</title>
+    </page>
+<!-- END -->
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/apple.xml">
+        <title>apple</title>
+    </page>
+<!-- END -->
+<!-- START -->
+        <page config-sh="cat $Pages/fzxg/bqb.xml">
+        <title>比奇堡</title>
+    </page>
+<!-- END -->
+    </pages>
+    </group>

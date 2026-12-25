@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<group>
+        <text>
+            <title>TG频道群组</title>
+            <desc>
+TG内群规：
+封禁拉黑:广告、黄赌毒、政治内容、刷屏、灰产相关、血腥暴力等
+删除:链接、违规词语、内容超过500字的文字，警告3次踢群封锁。
+电报为灰色地带，诈骗高发地，请不要在这里进行任何交易。因属于国外软件，被骗也无法追回，请勿相信他人。
+📌提示:私聊给你发送软件的，请不要理会，删除拉黑截图发给管理员即可，也请大家不要私聊乱给别人发送软件。一切后果自行承担
+            </desc>
+        </text>
+
+<!-- START -->
+    <page link="https://t.me/wlbbaa">
+        <title>TG通知频道</title>
+        <desc>@wlbbaa</desc>
+    </page>
+<!-- END -->
+
+<!-- START -->
+    <page link="https://t.me/ssdzn">
+        <title>TG交流群</title>
+        <desc>@sddzn</desc>
+    </page>
+<!-- END -->
+
+<!-- START -->
+    <page link="https://t.me/Nbhhdw_bot">
+        <title>反馈机器人</title>
+        <desc>@Nbhhdw_bot</desc>
+    </page>
+<!-- END -->
+</group>
+
+    <group title="">
+        <page config="kr-script/fzxg.xml" title="辅助相关" />
+    </group>
+    <group title="">
+        <page config="kr-script/yxql.xml" title="游戏清理" />
+    </group>
+    <group title="">
+        <page config="kr-script/Practical_Web_address.xml" title="开发者网址推荐" />
+    </group>
+    
+    <group title="">
+        <action>
+            <title>在线更新APP</title>
+            <desc>
+一般不更新，机器人或者交流群有反馈才更新。
+            </desc>
+            <resource file="kr-script/zxgx.sh" />
+            <set>$PAGE_WORK_DIR/zxgx.sh</set>
+        </action>
+        <action>
+            <title>在线更新内核</title>
+            <desc>
+一般用不到，特殊情况用这个！目前先不写。
+            </desc>
+            <resource file="kr-script/zxgxnh.sh" />
+            <set>$PAGE_WORK_DIR/zxgxnh.sh</set>
+        </action>
+            </group>

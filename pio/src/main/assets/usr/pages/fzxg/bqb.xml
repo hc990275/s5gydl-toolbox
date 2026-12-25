@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">频道名字：比奇堡通知频道👆</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1321997975</slice>
+            <slice size="16" color="#FF0000" break="true">交流群名字：比奇堡交流群👇</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1635997191</slice>
+        </slices>
+        </text>
+</group>
+
+<group title="TG相关">
+<!-- 频道-->
+    <page link="https://t.me/bqbnb">
+        <title>TG:通知频道</title>
+        <desc>@bqbnb</desc>
+    </page>
+<!-- END -->
+<!-- 聊天群 -->
+    <page link="https://t.me/bqbyyds">
+        <title>TG:交流群</title>
+        <desc>@bqbyyds</desc>
+    </page>
+<!-- END -->
+<!-- 反馈机器人 -->
+    <page link="https://t.me/Nbhhdw_bot">
+        <title>反馈机器人</title>
+        <desc>@Nbhhdw_bot</desc>
+    </page>
+
+    </group>
+<group title="验证相关">
+<!-- 比奇堡公告 -->
+      <action>
+            <title>比奇堡验证公告获取</title>
+            <desc>
+建议关注比奇堡主频道，此公告有可能更新不及时
+            </desc>
+            <set>. ./wlbbaa/bqbgg.sh</set>
+        </action>
+<!-- END -->
+
+<!-- START -->
+    <action interruptible="false">
+        <title>比奇堡过验证</title>
+        <desc>卡密和验证内容均在比奇堡主频道发布请大家关注比奇堡主频道</desc>
+        <set>. ./wlbbaa/bqbgyz.sh</set>
+        <params>
+            <param name="km" title="输入比奇堡主频道发布的卡密（很长……）" />
+            <param name="sz" title="输入比奇堡主频道发布的验证内容（一般是几个数字）" />
+        </params>
+    </action>
+<!-- END -->
+</group>
+<group title="下载相关">
+<!-- START -->
+    <page html="https://wwz.lanzouq.com/b030rglmf">
+        <title>比奇堡网盘</title>
+<desc>密码比奇堡nb</desc>
+    </page>
+<!-- END -->
+</group>

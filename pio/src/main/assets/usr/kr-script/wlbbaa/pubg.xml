@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<group>
+    <group title="封号解决方法">>
+        <text>
+            <title>修改安卓ID标识符</title>
+            <desc>
+自己用软件改！
+
+LSP框架模块 "应用伪装" 或 "设备id修改器"
+
+千万别用那个应用变量，几年前的应用现在已经过时了
+不兼容最新的安卓版本，改了没有效果的，跟没改一样
+
+或者 Google Play 商店 下载 Device Id Changer
+(需要ROOT，修改后需要重启才生效)
+            </desc>
+        </text>
+                <resource file="kr-script/pubg2.sh" />
+
+
+        <action>
+
+            <title>1.修改游戏AID设备标识符 (只兼容安卓7~11)</title>
+
+            <set>$PAGE_WORK_DIR/pubg2.sh</set>
+
+        </action>
+
+                <resource file="kr-script/pubg3.sh" />
+
+
+        <action>
+
+            <title>2.和平精英清理游戏设备日志</title>
+
+            <set>$PAGE_WORK_DIR/pubg/pubg3.sh</set>
+
+        </action>
+
+    </group>
+    <group>
+        <page config="kr-script/android12.xml" title="安卓12一键修改AID" />
+    </group>
+<group>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <group>
+        <text>
+        <slices>
+            <slice break="true"></slice>
+            <slice size="16" color="#FF0000" break="true">频道名字：🌹ℳ๓₯㎕ˆ随缘更新 🌙</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1473718026</slice>
+            <slice size="16" color="#FF0000" break="true">交流群名字：404 交流群 ❄</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1317845088</slice>
+        </slices>
+        </text>
+</group>
+        <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">公告</slice>
+        </slices>
+        </text>
+<!-- 公告 -->
+      <action>
+            <title>雪花即时公告</title>
+            <set>. ./wlbbaa/xhgg.sh</set>
+        </action>
+<!-- END -->
+         </group>
+
+<group title="TG相关">
+<!-- 频道-->
+    <page link="https://t.me/SnowDDD">
+        <title>TG通知频道</title>
+        <desc>@SnowDDD</desc>
+    </page>
+<!-- END -->
+<!-- 聊天群 -->
+    <page link="https://t.me/+iKT87c_PRpg4NTg1">
+        <title>TG交流群</title>
+        <desc>私密群组无法显示</desc>
+    </page>
+<!-- END -->
+<!-- 反馈机器人 -->
+    <page link="https://t.me/Nbhhdw_bot">
+        <title>反馈机器人</title>
+        <desc>@Nbhhdw_bot</desc>
+    </page>
+<!-- END -->
+</group>
+<!-- 释放sh-->
+<!-- END -->
+<!-- 雪花大杂烩过验证 -->
+    <group title="验证相关">
+      <action>
+            <title>雪花过验证</title>
+            <set>. ./wlbbaa/xhgyz.sh</set>
+        </action>
+<!-- END -->
+<!-- 雪花取消验证 -->
+      <action>
+            <title>雪花取消验证</title>
+            <set>. ./wlbbaa/xhqxyz.sh</set>
+        </action>
+    <action auto-off="false">
+        <title>雪花防闪</title>
+            <summary sh="echo '安装完雪花包后打开。'" />
+        <set>. ./wlbbaa/xhfs.sh</set>
+        <params>
+            <param name="sz" title="需要重装雪花的请关闭防闪！！       " options-sh="echo -e '0|［开启防闪］'\\n'1|［关闭防闪］'" value="0"/>
+        </params>
+            <param name="bm" title="你手机上雪花的应用包名    " placeholder="一般是com开头的" />
+    </action>
+    </group>

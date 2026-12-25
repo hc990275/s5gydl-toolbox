@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<group>
+    <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">封号解决方法</slice>
+            <slice size="16" color="#FF0000" break="true">修改安卓ID标识符</slice>
+            <slice size="16" color="#FF0000" break="true">自己用软件改！
+LSP框架模块 "应用伪装" 或 "设备id修改器"
+或者 Google Play 商店 下载 Device Id Changer
+(需要ROOT，修改后需要重启才生效)</slice>
+        </slices>
+        </text>
+                <resource file=". ./wlbbaa/cod2.sh" />
+
+
+        <action>
+
+            <title>1.修改游戏AID设备标识符 (只兼容安卓7~11)</title>
+
+            <set>. ./wlbbaa/cod2.sh</set>
+
+        </action>
+
+                <resource file=". ./wlbbaa/cod3.sh" />
+
+
+        <action>
+
+            <title>2.使命召唤清理游戏设备日志</title>
+
+            <set>. ./wlbbaa/cod3.sh</set>
+
+        </action>
+
+    </group>
+
+<group>

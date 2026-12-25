@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resource dir="file:///android_asset/Configuration_File" />
+<group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">小号网不跟随APP更新，请运行下面的更新功能</slice>
+        </slices>
+        </text>
+      <action>
+            <title>本页面即时公告</title>
+            <desc>小号网皆来自tg和QQ群搜集
+            </desc>
+            <set>. ./wlbbaa/xhwgg.sh</set>
+        </action>
+      <action>
+            <title>小号网更新</title>
+            <desc>一片空白
+            </desc>
+            <set>. ./wlbbaa/xhwgx.sh</set>
+        </action>
+         </group>
+<group>
+    <page html="https://404nb.lanzoum.com/b00pxnq6j">
+        <title>小号网①</title>
+<desc>谁谁谁的小号网</desc>
+    </page>
+    <page html="https://404nb.lanzoum.com/b00pxnq6j">
+        <title>小号网②</title>
+<desc>谁谁谁的小号网</desc>
+    </page>
+    <page html="https://404nb.lanzoum.com/b00pxnq6j">
+        <title>小号网③</title>
+<desc>谁谁谁的小号网</desc>
+    </page>
+    <page html="https://404nb.lanzoum.com/b00pxnq6j">
+        <title>小号网④</title>
+<desc>谁谁谁的小号网</desc>
+    </page>
+    <page html="https://404nb.lanzoum.com/b00pxnq6j">
+        <title>小号网⑤</title>
+<desc>谁谁谁的小号网</desc>
+    </page>
+    <page html="https://404nb.lanzoum.com/b00pxnq6j">
+        <title>小号网⑥</title>
+<desc>谁谁谁的小号网</desc>
+    </page>
+    <page html="https://404nb.lanzoum.com/b00pxnq6j">
+        <title>小号网⑦</title>
+<desc>谁谁谁的小号网</desc>
+    </page>
+    <page html="https://404nb.lanzoum.com/b00pxnq6j">
+        <title>小号网⑧</title>
+<desc>谁谁谁的小号网</desc>
+    </page>
+</group>

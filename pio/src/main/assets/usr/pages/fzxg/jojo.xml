@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <group>
+        <text>
+        <slices>
+            <slice break="true"></slice>
+            <slice size="16" color="#FF0000" break="true">频道名字：JOJO奇妙冒险通知频道🔥</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1761137520</slice>
+            <slice size="16" color="#FF0000" break="true">交流群名字：JoJo的奇妙冒险</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1588733556</slice>
+        </slices>
+        </text>
+</group>
+<group title="TG相关">
+<!-- 频道-->
+    <page link="https://t.me/JoJoCheatb">
+        <title>TG通知频道</title>
+        <desc>@JoJoCheatb</desc>
+    </page>
+<!-- END -->
+<!-- 聊天群 -->
+    <page link="https://t.me/JoJoCheat">
+        <title>TG交流群</title>
+        <desc>@JoJoCheat</desc>
+    </page>
+<!-- END -->
+<!-- 反馈机器人 -->
+    <page link="https://t.me/Nbhhdw_bot">
+        <title>反馈机器人</title>
+        <desc>@Nbhhdw_bot</desc>
+    </page>
+<!-- END -->
+</group>
+<!-- 释放sh-->
+<!-- END -->
+<!-- 雪花大杂烩过验证 -->
+    <group title="验证相关">
+      <action>
+            <title>JOJO过验证</title>
+            <set>. ./wlbbaa/jojogyz.sh</set>
+        </action>
+<!-- END -->
+<!-- 雪花取消验证 -->
+      <action>
+            <title>JOJO取消验证</title>
+            <set>. ./wlbbaa/jojoqxyz.sh</set>
+        </action>
+    </group>

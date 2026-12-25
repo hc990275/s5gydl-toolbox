@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+        <group>
+                <text>
+            <title>各众辅助相关</title>
+            <desc>
+★ 请选择自己想要玩的APP
+
+所有下载目录/data/media/0/Download/
+            </desc>
+        </text>
+        <page config="kr-script/xh.xml" title="雪花" />
+        <page config="kr-script/World.xml" title="World" />
+        <page config="kr-script/nrlsp.xml" title="nrlsp" />
+        <page config="kr-script/bqb.xml" title="比奇堡" />
+    </group>

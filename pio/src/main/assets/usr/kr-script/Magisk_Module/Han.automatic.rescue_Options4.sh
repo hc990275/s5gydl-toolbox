@@ -1,0 +1,9 @@
+0|无
+Disable|①禁用所有Magisk模块
+CD_num|②自定义禁用几个模块
+Custom_Disabled|③自定义禁用指定模块
+CQ|④重启
+recovery|⑤进入recovery模式
+Security_mode|⑥进入安全模式
+fastboot|⑦进入FASTBOOT模式
+9008|⑧进入9008模式（不推荐）

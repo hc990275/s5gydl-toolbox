@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <group>
+        <text>
+        <slices>
+            <slice size="16" color="#FF0000" break="true">频道名字：🌈大自然の搬运工🇨🇳</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1575321016</slice>
+            <slice size="16" color="#FF0000" break="true">交流群名字：🌈搬运工の交流群✨</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1795349951</slice>
+            <slice size="16" color="#FF0000" break="true">频道名字：【影】王者荣耀绘制</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1768783436</slice>
+            <slice size="16" color="#FF0000" break="true">交流群名字：【影】王者荣耀绘制交流群</slice>
+            <slice size="16" color="#FF0000" break="true">ID:1180764814</slice>
+        </slices>
+        </text>
+</group>
+
+<group title="TG相关">
+<!-- 频道-->
+    <page link="https://t.me/Banyun12138">
+        <title>TG:搬运-通知频道</title>
+        <desc>@Banyun12138</desc>
+    </page>
+<!-- END -->
+<!-- 聊天群 -->
+    <page link="https://t.me/Banyun12139">
+        <title>TG:搬运-交流群</title>
+        <desc>@Banyun12139</desc>
+    </page>
+<!-- END -->
+<!-- 频道-->
+    <page link="https://t.me/Banyun12137">
+        <title>TG:影-通知频道</title>
+        <desc>@Banyun12137</desc>
+    </page>
+<!-- END -->
+<!-- 聊天群 -->
+    <page link="https://t.me/Banyun12136">
+        <title>TG:影-交流群</title>
+        <desc>@Banyun12136</desc>
+    </page>
+<!-- END -->
+<!-- 反馈机器人 -->
+    <page link="https://t.me/Nbhhdw_bot">
+        <title>反馈机器人</title>
+        <desc>@Nbhhdw_bot</desc>
+    </page>
+
+    </group>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<group title="手机信息修改">
+<!-- START -->
+    <action>
+        <title>查看已保存的WiFi密码</title>
+        <set>. ./wifi.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <action>
+        <title>关于本机</title>
+        <set>. ./About_This_Machine.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <action>
+        <title>查看本机ip信息</title>
+        <set>. ./View_Ip_info.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <page html="https://ip.skk.moe" >
+        <title>IP地址检测</title>
+    </page>
+<!-- END -->
+<!-- START -->
+    <action locked="$LOCKED">
+        <title>简单的查看已安装的Magisk模块信息</title>
+        <set>. ./Magisk_Module/Modules_View.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <action interruptible="false">
+        <title>自定义修改设备ID</title>
+        <set>settings put secure android_id $id</set>
+        <params>
+            <param name="id" required="true" />
+        </params>
+    </action>
+<!-- END -->
+<!-- START -->
+    <action interruptible="false" visible=". ./support/No_Android10.sh">
+        <title>自定义修改WiFi，MAC地址</title>
+        <desc>重启手机后会恢复默认</desc>
+        <set>. ./Modify_MAC.sh</set>
+        <params>
+            <param name="MAC" title="输入12位字母或者数字组合地址，不正确的MAC地址会修改失败！" value="08:00:20:0A:8C:6D" />
+        </params>
+    </action>
+<!-- END -->
+<!-- START -->
+    <page activity="com.android.settings/com.android.settings.fuelgauge.PowerModeSettings">
+        <title>切换手机运行模式</title>
+        <desc>开关性能模式</desc>
+    </page>
+<!-- END -->
+
+<!-- START -->
+    <action  confirm="true" interruptible="false">
+        <title>强制性结束手机上所有第三方软件进程</title>
+        <set>. ./Kill_APK.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <action interruptible="false" auto-off="true">
+        <title>查看/结束三方应用进程</title>
+        <desc>查看哪些第三方应用在后台运行，选中即可结束运行</desc>
+        <set>. ./Kill_APK-3.sh -k</set>
+            <param name="package" type="app" multiple="true" options-sh=". ./Kill_APK-3.sh" />
+    </action>
+<!-- END -->
+
+<!-- START -->
+<!-- END -->
+
+<!-- START -->
+    <action interruptible="false">
+        <title>保护/解除指定文件/文件夹</title>
+        <set>. ./Protection.sh</set>
+        <params>
+            <param name="Subdirectory" label="应用到子目录" type="checkbox" value="1" />
+            <param name="Option" desc="注意：当选择方案②时如果在被保护的目录下新建了目录则需要重新保护，否则无法对新建的目录生效" options-sh="printf '1|①　无法添加/删除\n2|②　只允许添加无法删除\n0|③　解除/恢复默认'" />
+            <param name="File_Dir" title="输入文件/文件夹路径，输入多个请用回车键换行（支持通配符*和?）" />
+            <param name="File_Dir2" type="folder" title="使用文件选择器选择文件，可长按选择目录" />
+        </params>
+    </action>
+<!-- END -->
+<!--START -->
+    <action>
+        <title>清理空文件、空目录、应用cache缓存目录</title>
+        <set>. ./Delete_empty_directory_and_empty_file.sh</set>
+        <params>
+            <param name="Empty_Dir" label="清理空目录" type="checkbox" value="1" />
+            <param name="Empty_File" label="清理空文件" type="checkbox" value="1" />
+            <param name="Clean_cache" label="清理所有应用缓存目录" type="checkbox" value="1" />
+            <param name="Clean" title="可输入目录绝对路径，也可以通过文件选择器长按选定目录" type="folder" editable="true" required="true" desc="上面是默认路径，请自行根据需求更改目录，温馨提示：可用「MT管理器」长按目录或文件 -->点属性 -->点击目录即可复制目录绝对路径，长按目录或长按名称即可复制文件绝对路径" value="$SD_PATH" />
+        </params>
+    </action>
+<!-- END -->
+<!-- START -->
+    <switch shell="hidden"  auto-off="true" interruptible="false">
+        <title>深色模式</title>
+        <desc>如果您的设备系统没有深色模式开关，可以在这里开启&#x000A;注：可能仅部分设备需要重启手机或重启应用才会生效</desc>
+        <get>. ./switchs/Dark_Mode_Get.sh</get>
+        <set>. ./switchs/Dark_Mode_Set.sh</set>
+    </switch>
+<!-- END -->
+<!-- START -->
+    <action  confirm="true" interruptible="false">
+        <title>Shamiko黑白名单功能</title><desc>该功能立即生效，启用白名单模式，未获取root权限的软件不会获取root，想要获取root请关闭Shamiko白名单</desc>
+        <set>. ./wlbbaa/heibai.sh</set>
+    </action>
+<!-- END -->
+<!-- START -->
+    <switch shell="hidden" auto-off="true" interruptible="false">
+        <title>显示点按操作反馈</title>
+        <desc>打开此开关为显示触摸球</desc>
+        <get>settings get system show_touches</get>
+        <set>settings put system show_touches $state</set>
+    </switch>
+<!-- END -->
+<!-- START -->
+    <switch shell="hidden" auto-off="true" interruptible="false">
+        <title>显示触摸点坐标</title>
+        <get>settings get system pointer_location</get>
+        <set>settings put system pointer_location $state</set>
+    </switch>
+<!-- END -->
+
+</group>
