@@ -620,7 +620,7 @@ echo "已关闭防封，即将重启助手 "
 rm -rf /data/app/.cfmff
     sleep 3s
 rm $0
-am force-stop abc.xcom
-am start -S abc.xcom/com.projectkr.shell.SplashActivity
+am force-stop $Package_name
+am start -S $Package_name/com.projectkr.shell.SplashActivity
 fi
     sleep 2

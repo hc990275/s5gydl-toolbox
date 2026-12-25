@@ -793,7 +793,7 @@ Frame_installation_Check() {
 }
 
 Play_Music() {
-    am start -n $Package_name/com.projectkr.shell.MusicPlayer --es music "$1" 1>/dev/null
+    am start -n $Package_name/com.projectkr.shell.MusicPlayer --es music "$1" 1>/dev/null 2>/dev/null || echo "提示：当前版本未内置原版音乐播放界面，无法内嵌播放"
 }
 
 Power() {
