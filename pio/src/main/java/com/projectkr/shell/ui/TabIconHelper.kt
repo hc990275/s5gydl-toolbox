@@ -7,6 +7,7 @@ import android.view.View
 import android.widget.ImageView
 import android.widget.TabHost
 import android.widget.TextView
+import androidx.core.content.ContextCompat
 import com.projectkr.shell.R
 
 class TabIconHelper(private var tabHost: TabHost, private var activity: Activity) {
@@ -23,38 +24,49 @@ class TabIconHelper(private var tabHost: TabHost, private var activity: Activity
         val tabId = "tab_" + views.size
 
         textView.text = text
-
-        // val tintIcon = DrawableCompat.wrap(view.drawable)
-        // val csl = getResources().getColorStateList(R.color.colorAccent)
-        // DrawableCompat.setTintList(tintIcon, csl)
-        // imageView.setImageDrawable(tintIcon)
-        // imageView.setColorFilter(getColorAccent())
-
-        if (views.size != 0) {
-            layout.alpha = 0.3f
-        }
         imageView.setImageDrawable(drawable)
         views.add(layout)
-        // imageView.setBackgroundResource(R.drawable.tab_background)
+
         tabHost.addTab(tabHost.newTabSpec(tabId).setContent(content).setIndicator(layout))
+        updateHighlight()
 
         return tabId
     }
 
-    fun getColorAccent(): Int {
+    private fun resolveColor(attr: Int): Int {
         val typedValue = TypedValue()
-        this.activity.theme.resolveAttribute(R.attr.colorAccent, typedValue, true)
-        return typedValue.data
+        activity.theme.resolveAttribute(attr, typedValue, true)
+        return if (typedValue.resourceId != 0) {
+            ContextCompat.getColor(activity, typedValue.resourceId)
+        } else {
+            typedValue.data
+        }
+    }
+
+    fun getColorAccent(): Int {
+        return resolveColor(R.attr.colorAccent)
+    }
+
+    private fun getSecondaryTextColor(): Int {
+        return resolveColor(android.R.attr.textColorSecondary)
     }
 
     fun updateHighlight() {
+        val accent = getColorAccent()
+        val secondary = getSecondaryTextColor()
         for (i in 0 until tabHost.tabWidget.tabCount) {
             val tab = tabHost.tabWidget.getChildAt(i)
-            if (i == tabHost.currentTab) {
-                tab.alpha = 1f
-            } else {
-                tab.alpha = 0.3f
+            val selected = i == tabHost.currentTab
+            val icon = tab.findViewById<ImageView>(R.id.ItemIcon)
+            val title = tab.findViewById<TextView>(R.id.ItemTitle)
+            if (icon != null) {
+                icon.setColorFilter(if (selected) accent else secondary)
+                icon.alpha = if (selected) 1f else 0.85f
             }
+            if (title != null) {
+                title.setTextColor(if (selected) accent else secondary)
+            }
+            tab.alpha = 1f
         }
     }
 }

@@ -21,7 +21,11 @@ object ThemeModeState {
     fun switchTheme(activity: Activity? = null): ThemeMode {
         if (activity != null) {
             val uiModeManager = activity.applicationContext.getSystemService(Context.UI_MODE_SERVICE) as UiModeManager
-            val nightMode = (uiModeManager.nightMode == UiModeManager.MODE_NIGHT_YES)
+            val nightMode = when (ThemeConfig(activity).getThemeMode()) {
+                1 -> false
+                2 -> true
+                else -> (uiModeManager.nightMode == UiModeManager.MODE_NIGHT_YES)
+            }
 
             // 设置壁纸作为背景需要读取外置存储权限
             if (ThemeConfig(activity).getAllowTransparentUI() && checkPermission(activity, Manifest.permission.READ_EXTERNAL_STORAGE) && checkPermission(activity, Manifest.permission.WRITE_EXTERNAL_STORAGE)) {

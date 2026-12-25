@@ -16,6 +16,8 @@ import android.view.Menu
 import android.view.MenuItem
 import android.view.View
 import android.widget.CompoundButton
+import android.widget.RadioGroup
+import androidx.appcompat.app.AlertDialog
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.Toolbar
@@ -308,7 +310,27 @@ class MainActivity : AppCompatActivity() {
                 }
                 transparentUi.isChecked = themeConfig.getAllowTransparentUI()
 
+                val themeGroup = layout.findViewById<RadioGroup>(R.id.theme_mode_group)
+                themeGroup.check(when (themeConfig.getThemeMode()) {
+                    1 -> R.id.theme_mode_light
+                    2 -> R.id.theme_mode_dark
+                    else -> R.id.theme_mode_follow
+                })
+                themeGroup.setOnCheckedChangeListener { _, checkedId ->
+                    val mode = when (checkedId) {
+                        R.id.theme_mode_light -> 1
+                        R.id.theme_mode_dark -> 2
+                        else -> 0
+                    }
+                    themeConfig.setThemeMode(mode)
+                    recreate()
+                }
+
                 DialogHelper.customDialog(this, layout)
+            }
+            R.id.option_menu_theme -> {
+                showThemeModeDialog()
+                return true
             }
             R.id.option_menu_reboot -> {
                 DialogPower(this).showPowerMenu()
@@ -346,4 +368,21 @@ class MainActivity : AppCompatActivity() {
         }
         return super.onOptionsItemSelected(item)
     }
+
+    private fun showThemeModeDialog() {
+        val labels = arrayOf("跟随系统", "浅色模式", "深色模式")
+        val themeConfig = ThemeConfig(this)
+        AlertDialog.Builder(this)
+            .setTitle("主题模式")
+            .setSingleChoiceItems(labels, themeConfig.getThemeMode()) { dialog, which ->
+                dialog.dismiss()
+                if (which != themeConfig.getThemeMode()) {
+                    themeConfig.setThemeMode(which)
+                    recreate()
+                }
+            }
+            .setNegativeButton("取消", null)
+            .show()
+    }
+
 }

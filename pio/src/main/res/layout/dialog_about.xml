@@ -88,6 +88,39 @@
                     android:textColor="#aaaaaa"
                     android:textSize="11dp" />
             </LinearLayout>
+
         </LinearLayout>
+            <RadioGroup
+                android:id="@+id/theme_mode_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="主题模式"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="4dp" />
+
+                <RadioButton
+                    android:id="@+id/theme_mode_follow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="跟随系统" />
+
+                <RadioButton
+                    android:id="@+id/theme_mode_light"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="浅色模式" />
+
+                <RadioButton
+                    android:id="@+id/theme_mode_dark"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="深色模式" />
+            </RadioGroup>
     </LinearLayout>
 </FrameLayout>

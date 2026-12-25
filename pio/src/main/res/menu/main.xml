@@ -22,4 +22,10 @@
         android:title=""
         android:visible="true"
         app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/option_menu_theme"
+        android:orderInCategory="200"
+        android:title="主题模式"
+        android:visible="true"
+        app:showAsAction="never" />
 </menu>
