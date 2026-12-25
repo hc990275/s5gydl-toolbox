@@ -34,7 +34,7 @@ cat <<EOL
     <action>
         <title>重启辅助工具箱APP</title>
         <desc>等了很久还是没加载出来就重启吧~</desc>
-        <script>am start -S $Package_name/.SplashActivity %26%26 echo '请尝试手动重启APP！'</script>
+        <script>am start -S $Package_name/com.projectkr.shell.SplashActivity %26%26 echo '请尝试手动重启APP！'</script>
     </action>
 </group>
 EOL
